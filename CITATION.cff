@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "lsie-two-level: solver, timing data and cost model for two-level parallel schemes for layers with holes"
+version: 0.8.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/Tsarov-Roman/COST-MODEL-BASED-CHOICE-OF-A-TWO-LEVEL-PARALLEL-SCHEME-"
+authors:
+  - family-names: Tsarov
+    given-names: Roman
+    orcid: "https://orcid.org/0000-0001-9897-9672"
+    affiliation: "State University of Intelligent Technologies and Telecommunications, Odesa, Ukraine"
+  - family-names: Severyn
+    given-names: Mykola
+    affiliation: "State University of Intelligent Technologies and Telecommunications; Odesa I. I. Mechnikov National University, Odesa, Ukraine"
+preferred-citation:
+  type: article
+  title: "Cost-Model-Based Choice of a Two-Level Parallel Scheme for Solution Databases of Layers with Holes"
+  authors:
+    - family-names: Tsarov
+      given-names: Roman
+    - family-names: Severyn
+      given-names: Mykola
+  journal: "Electronics and Information Technologies"
+  year: 2026

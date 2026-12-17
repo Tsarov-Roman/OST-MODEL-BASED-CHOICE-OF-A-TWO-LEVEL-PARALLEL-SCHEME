@@ -1,0 +1,7 @@
+Measurement environment (values reported in the paper)
+Machine: virtual machine, 2 cores of Intel Xeon 2.1 GHz, 8 GB RAM, Linux
+Python 3.13.17
+numpy==2.5.3
+scipy==1.18.1
+OpenBLAS 0.3.34 (supplied with NumPy), OPENBLAS_NUM_THREADS=1
+lsie 0.8.0
